@@ -1,6 +1,6 @@
-# p6m7g8-actions/p6df-checkout
+# p6m7g8-actions/gh-repo-checkout
 
-- [p6m7g8-actions/p6df-checkout](#p6m7g8-actionsp6df-checkout)
+- [p6m7g8-actions/gh-repo-checkout](#p6m7g8-actionsgh-repo-checkout)
   - [Usage](#usage)
 
 ## Usage

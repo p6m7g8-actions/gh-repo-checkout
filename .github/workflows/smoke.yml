@@ -13,5 +13,5 @@ jobs:
       - name: Run local checkout action
         uses: ./
         with:
-          repository: p6m7g8-actions/checkout
+          repository: p6m7g8-actions/gh-repo-checkout
           fetch-depth: 1
